@@ -1,14 +1,14 @@
-| Action | Owner | Deadline |
-|--------|-------|----------|
-| Reply to Sofia: packaging deadline and approval by Helena | Me | Today |
-| Send Marek the AUBE status update for the management committee | Me | In 2 days, before 9am |
-| Call Helena and give a firm answer on quantities | Me | In 2 days |
-| Send the matt brass renders to Helena | Sofia | In 3 days |
-| Confirm the exact number of globes to Aiko (1,500 or 1,800) | Thomas (after my call with Helena) | In 4 days |
-| If Helena agrees, order the 300 extra globes from Santraginus Glass | Thomas | In 4 days |
-| Send the packaging files with the new Bazar Betelgeuse logo | Sofia | In 7 days |
-| Get Helena's approval of the packaging before printing | Me | In 10 days (logo change) |
-| Produce the 3 matt brass prototypes | Thomas | In 9 days |
-| Deliver the 1,500 globes to Light City | Kofi (Santraginus Glass) | In 3 weeks |
-| Assemble the 1,500 lamps | Thomas | 2 weeks after the globes arrive (in 5 weeks) |
-| Transport the lamps to the Bazar Betelgeuse warehouses (3 days) | Aiko | Before the launch, in 6 weeks |
+| Action                                                                   | Owner                              | Deadline                                      |
+|--------------------------------------------------------------------------|------------------------------------|-----------------------------------------------|
+| Reply to Sofia: packaging deadline and approval by Helena                | Me                                 | Today                                         |
+| Send Marek the AUBE status update for the management committee           | Me                                 | In 2 days, before 9am                         |
+| Call Helena and give a firm answer on quantities                         | Me                                 | In 2 days                                     |
+| Send the matt brass renders to Helena                                    | Sofia                              | In 3 days                                     |
+| Confirm the exact number of globes to Aiko (1,500 or 1,800)              | Thomas (after my call with Helena) | In 4 days                                     |
+| If Helena agrees, order the 300 extra globes from Santraginus Glass      | Thomas                             | In 4 days                                     |
+| Send the packaging files with the new Bazar Betelgeuse logo              | Sofia                              | In 7 days                                     |
+| Get Helena's approval of the packaging before printing                   | Me                                 | In 10 days (logo change)                      |
+| Produce the 3 matt brass prototypes                                      | Thomas                             | In 9 days                                     |
+| Deliver the 1,500 globes to Light City                                   | Kofi (Santraginus Glass)           | In 3 weeks                                    |
+| Assemble the 1,500 lamps                                                 | Thomas                             | 2 weeks after the globes arrive (in 5 weeks)  |
+| Transport the lamps to the Bazar Betelgeuse warehouses (3 days)          | Aiko                               | Before the launch, in 6 weeks                 |
