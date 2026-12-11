@@ -1,16 +1,16 @@
-# MINUTES — Marketing launch of the AUBE range
+MINUTES — Marketing launch of the AUBE range
 
 - **Date:** 10 December 7419
 - **Participants:** Shahed (project manager, chair), Marek Nowak (sales director), Léo (marketing), Sofia Reyes (designer)
 
-## DECISIONS
+DECISIONS
 
 - Retail price of the bedside lamp: €79 (replaces the €89 first noted).
 - Photo shoot: in 14 days (the photographer is not available in 11 days). Photos are needed within 3 weeks at the latest.
 - Ad budget: €12,000 (replaces €15,000), subject to approval by the finance department.
 - Advertising channels proposed with the budget: ads on the Sub-Etha network and inserts in The Hitchhiker's Guide to the Galaxy.
 
-## ACTIONS
+ACTIONS
 
 | What                                               | Who                 | By when                          |
 |----------------------------------------------------|---------------------|----------------------------------|
@@ -21,7 +21,7 @@
 | Send the influencer list with a cost estimate      | Léo                 | In 8 days                        |
 | Produce the matt brass prototypes for the shoot    | Thomas (not present)| In 9 days                        |
 
-## OPEN ISSUES
+OPEN ISSUES
 
 - Influencers: pay them or only send them lamps? To be decided once the budget is approved.
 - Ad budget: finance approval is still pending.
